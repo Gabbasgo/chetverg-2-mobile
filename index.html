@@ -89,11 +89,15 @@
   <h2 class="rv">Готовитесь к защите проекта?</h2>
   <p class="l2 rv" style="--d:.1s">Сориентируем по составу<br>презентации и срокам</p>
   <form class="fm rv" style="--d:.2s" id="form" novalidate>
-    <input id="f1" name="idea" type="text" placeholder="Описание идеи или кадастровый номер" autocomplete="off">
-    <input id="f2" name="phone" type="tel" placeholder="Номер телефона" autocomplete="tel">
-    <button class="btn" type="submit">Получить расчёт</button>
-    <div class="ok" id="ok">Спасибо! Открываем письмо с вашей заявкой…</div>
-  </form>
+  <input id="f1" name="name" type="text" placeholder="Имя" autocomplete="off">
+  <input id="f2" name="contact" type="tel" placeholder="Контакт для связи" autocomplete="tel">
+  <input id="f3" name="email" type="email" placeholder="Почта" autocomplete="email">
+  <div class="check-row">
+    <input type="checkbox" id="agree" name="agree">
+    <label for="agree">Согласие на обработку (передачу) персональных данных</label>
+  </div>
+  <button class="btn" type="submit">Отправить</button>
+</form>
   <div class="cb">
     <a class="btn rv" href="tel:+79991326294">+7 (999) 132-62-94</a>
     <a class="btn rv" style="--d:.12s" href="mailto:murat.bogdanof@yandex.ru">murat.bogdanof@yandex.ru</a>
