@@ -166,7 +166,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 #f input.fi {
     font-weight: 300 !important; /* 300 — это Light (самый тонкий из подключенных). 400 — Regular */
     font-family: 'Montserrat', sans-serif !important; /* Принудительно задаем шрифт */
-    padding-left: 24px !important; /* Сдвигаем текст правее (24px — примерно 1.5 см) */
+    padding-left: 30px !important; /* Сдвигаем текст правее (24px — примерно 1.5 см) */
 }
 
 /* Настройка текста-подсказки (Имя*, Телефон* и т.д.) */
