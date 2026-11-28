@@ -91,7 +91,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 /* contacts */
 .ct{position:relative;height:60.4rem;background:#888 url(../assets/img/contacts.jpg) center/cover;color:var(--dark);text-align:center;overflow:hidden}
 .ct:before{content:"";position:absolute;inset:0;background:rgba(236,236,236,.42);backdrop-filter:blur(0.5rem);-webkit-backdrop-filter:blur(0.5rem)}.ct>*{z-index:1}.ct h2{position:absolute;left:0;right:0;top:3.2rem;font:600 2rem/2.6rem Montserrat;color:var(--dark)}
-.ct .l2{position:absolute;left:0;right:0;top:6.7rem;font-size:1.4rem;line-height:1.3rem;font-weight:400;color:var(--dark)}
+.ct .l2{position:absolute;left:0;right:0;top:6.2rem;font-size:1.4rem;line-height:1.3rem;font-weight:400;color:var(--dark)}
 /* Обновленная форма */
 .fm{position:absolute;left:6.2rem;right:6.2rem;top:11.5rem;display:flex;flex-direction:column;gap:7px}
 .fm input{display:block;width:100%;height:3.5rem;border:0;border-radius:0;background:#D9D9D9;padding:0 0.9rem;font:500 1.1rem Montserrat;color:#111;outline:0;transition:background .25s,box-shadow .25s;margin-bottom:0}
