@@ -102,8 +102,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .fm .ok{display:none} /* Оставляем, если где-то используется, но теперь не нужно */
 
 /* Новый чекбокс */
-.check-row{display:flex;align-items:center;justify-content:center;gap:0.8rem;text-align:left;font-size:.9rem;line-height:1.2;color:var(--dark);margin-top:7px}
-.check-row label {
+.check-row{display:flex;align-items:center;gap:0.8rem;width:fit-content;margin:7px auto 0;text-align:left;font-size:.9rem;line-height:1.2;color:var(--dark)}.check-row label {
   cursor: pointer;}
 /* Чекбокс теперь идеально круглый и масштабируется */
 .check-row input[type="checkbox"] {
