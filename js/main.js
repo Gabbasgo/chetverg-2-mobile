@@ -123,4 +123,4 @@
       submitBtn.disabled = false;
     });
   });
-  });
+  })();
