@@ -162,13 +162,15 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 
 .ar svg{width:1.8rem;height:1.8rem}
 /* Настройка текста внутри полей ввода */
-input.fi {
-    font-weight: 300 !important; /* Делаем шрифт Regular (обычный) вместо Medium */
-    padding-left: 1.7rem !important; /* Сдвигаем текст правее (увеличиваем отступ слева) */
-    padding-right: 1.7rem !important; /* Симметричный отступ справа */
+/* Прицеливаемся конкретно в поля ввода внутри формы #f */
+#f input.fi {
+    font-weight: 300 !important; /* 300 — это Light (самый тонкий из подключенных). 400 — Regular */
+    font-family: 'Montserrat', sans-serif !important; /* Принудительно задаем шрифт */
+    padding-left: 24px !important; /* Сдвигаем текст правее (24px — примерно 1.5 см) */
 }
 
-/* Настройка текста-подсказки (placeholder) внутри поля */
-input.fi::placeholder {
-    font-weight: 300 !important; /* Подсказка тоже будет обычной */
+/* Настройка текста-подсказки (Имя*, Телефон* и т.д.) */
+#f input.fi::placeholder {
+    font-weight: 300 !important; /* Подсказка тоже будет тонкой */
+    color: #a0a0a0 !important; /* Немного приглушим цвет, чтобы текст было легче читать */
 }
