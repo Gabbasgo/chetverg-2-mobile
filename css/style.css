@@ -161,16 +161,20 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}.dn.on{animation:none}.hero>img{animation:none;transform:none}}
 
 .ar svg{width:1.8rem;height:1.8rem}
-/* Настройка текста внутри полей ввода */
-/* Прицеливаемся конкретно в поля ввода внутри формы #f */
+/* Жестко задаем шрифт и отступы для всех полей в форме */
 #f input.fi {
-    font-weight: 300 !important; /* 300 — это Light (самый тонкий из подключенных). 400 — Regular */
-    font-family: 'Montserrat', sans-serif !important; /* Принудительно задаем шрифт */
-    padding-left: 30px !important; /* Сдвигаем текст правее (24px — примерно 1.5 см) */
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif !important;
+    font-weight: 300 !important; /* 300 — это тонкий (Light), 400 — обычный */
+    font-size: 16px !important; /* 16px важно для мобильных, иначе iPhone может зумить экран */
+    padding-left: 24px !important;
+    -webkit-appearance: none !important; /* Отключает навязывание стилей Safari */
+    appearance: none !important;
 }
 
-/* Настройка текста-подсказки (Имя*, Телефон* и т.д.) */
+/* То же самое для текста-подсказки (Имя*, Телефон*) */
 #f input.fi::placeholder {
-    font-weight: 300 !important; /* Подсказка тоже будет тонкой */
-    color: #a0a0a0 !important; /* Немного приглушим цвет, чтобы текст было легче читать */
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 16px !important;
+    opacity: 0.8 !important;
 }
