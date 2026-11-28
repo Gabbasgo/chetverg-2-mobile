@@ -102,8 +102,16 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .fm .ok{display:none} /* Оставляем, если где-то используется, но теперь не нужно */
 
 /* Новый чекбокс */
-.check-row{display:flex;align-items:align-items:flex-start;gap:0.8rem;width:fit-content;margin:7px auto 0;text-align:left;font-size:.9rem;line-height:1.2;color:var(--dark)}.check-row label {
-  cursor: pointer;}
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 100%; /* Растягиваем на всю ширину формы, как поля ввода */
+  margin: 7px 0 0 0; /* Убираем центрирование, прижимаем к левому краю */
+  text-align: left;
+  font-size: .9rem;
+  line-height: 1.3; /* Немного увеличили межстрочный интервал для читаемости */
+  color: var(--dark);}
 /* Чекбокс теперь идеально круглый и масштабируется */
 .check-row input[type="checkbox"] {
   appearance: none;
